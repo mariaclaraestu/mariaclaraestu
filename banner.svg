@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Maria Clara Gonçalves, desenvolvedora full stack em formação">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1238"/><stop offset=".6" stop-color="#4a1f63"/><stop offset="1" stop-color="#a83a6e"/></linearGradient><clipPath id="c"><rect width="1200" height="320" rx="20"/></clipPath></defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,monospace}
+.l,.r{animation:t .5s ease-in-out infinite alternate}.r{animation-delay:-.5s}
+.k{animation:b 1.1s steps(1) infinite}
+.s{animation:w 3s ease-in-out infinite alternate}
+.e{animation:p 4s infinite;transform-box:fill-box;transform-origin:center}
+.q{animation:v 2.6s ease-in-out infinite alternate;transform-origin:1035px 250px}
+@keyframes t{to{transform:translateY(-9px)}}
+@keyframes b{50%{opacity:0}}
+@keyframes w{from{opacity:.25}to{opacity:1}}
+@keyframes p{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes v{from{transform:rotate(-6deg)}to{transform:rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="320" fill="url(#g)"/>
+<circle cx="920" cy="170" r="190" fill="#fff" opacity=".06"/><circle cx="920" cy="170" r="135" fill="#fff" opacity=".06"/>
+<g fill="#ffd9a0"><circle class="s" cx="690" cy="55" r="3"/><circle class="s" cx="760" cy="120" r="2" style="animation-delay:-1s"/><circle class="s" cx="1110" cy="60" r="3" style="animation-delay:-2s"/><circle class="s" cx="1150" cy="150" r="2"/><circle class="s" cx="640" cy="215" r="2" style="animation-delay:-1.5s"/><circle class="s" cx="520" cy="40" r="2" style="animation-delay:-.7s"/></g>
+<text class="m" x="64" y="88" font-size="22" fill="#ffb38a">&gt; oi, eu sou a<tspan class="k" dx="6">_</tspan></text>
+<text x="62" y="152" font-size="56" font-weight="700" fill="#fff">Maria Clara Gonçalves</text>
+<text x="64" y="198" font-size="26" fill="#ecdcf5">Desenvolvedora Full Stack em formação</text>
+<text class="m" x="64" y="250" font-size="20" fill="#ffb38a">Angular · TypeScript · Node.js · NestJS</text>
+<path class="q" d="M1010 262C1080 270 1100 215 1072 185" fill="none" stroke="#17131f" stroke-width="22" stroke-linecap="round"/>
+<path d="M812 320C812 215 850 180 920 180s108 35 108 140z" fill="#17131f"/>
+<path d="M880 320C880 240 895 205 920 205s40 35 40 115z" fill="#fff"/>
+<path d="M848 130L852 62L896 94zM992 130L988 62L944 94z" fill="#17131f"/>
+<path d="M859 100L861 78L880 93zM981 100L979 78L960 93z" fill="#e58aa8"/>
+<ellipse cx="920" cy="142" rx="78" ry="62" fill="#17131f"/>
+<path d="M920 112C930 142 966 150 958 176C948 206 892 206 882 176C874 150 910 142 920 112z" fill="#fff"/>
+<g class="e"><ellipse cx="888" cy="138" rx="13" ry="14" fill="#ffd166"/><ellipse cx="952" cy="138" rx="13" ry="14" fill="#ffd166"/><ellipse cx="889" cy="140" rx="5" ry="10" fill="#17131f"/><ellipse cx="951" cy="140" rx="5" ry="10" fill="#17131f"/></g>
+<path d="M912 160h16l-8 9z" fill="#e58aa8"/>
+<path d="M920 169q-7 12-16 6M920 169q7 12 16 6" fill="none" stroke="#17131f" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M868 168l-34-6M868 176l-34 5M972 168l34-6M972 176l34 5" stroke="#fff" stroke-width="2" opacity=".7" stroke-linecap="round"/>
+<g class="l"><ellipse cx="850" cy="226" rx="24" ry="16" fill="#fff"/></g><g class="r"><ellipse cx="990" cy="226" rx="24" ry="16" fill="#fff"/></g>
+<rect x="818" y="228" width="204" height="100" rx="10" fill="#cfd3de"/><rect x="818" y="228" width="204" height="6" rx="3" fill="#eef0f5"/>
+<text class="m" x="920" y="288" font-size="30" font-weight="700" fill="#6b3a86" text-anchor="middle">&lt;/&gt;</text>
+</g></svg>
